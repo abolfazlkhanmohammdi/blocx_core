@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.3.1] - 2026-12-23
+
+### Fixed
+* Parameterized `BlocxEventHubMixin<E extends BlocxBaseEvent, S extends BlocxBaseState> on BlocxBaseBloc<E, S>` so typed `BlocxBaseBloc<E, S>` subclasses can mix it in without triggering `conflicting_generic_interfaces`.
+* Implemented value-based `operator ==`, `hashCode`, and `toString()` on `BlocxEventOrigin` so non-`const` origin comparisons work reliably for self-loop suppression.
+
 ## [1.3.0] - 2026-11-11
 
 ### Added

@@ -52,4 +52,18 @@ class BlocxEventOrigin {
   final String source;
 
   const BlocxEventOrigin({required this.feature, required this.source});
+
+  @override
+  bool operator ==(Object other) =>
+      identical(this, other) ||
+      other is BlocxEventOrigin &&
+          runtimeType == other.runtimeType &&
+          feature == other.feature &&
+          source == other.source;
+
+  @override
+  int get hashCode => Object.hash(feature, source);
+
+  @override
+  String toString() => 'BlocxEventOrigin(feature: $feature, source: $source)';
 }
